@@ -1,4 +1,3 @@
-# Kairun
 # Hi, I'm Caio 👋
 
 ## About Me
