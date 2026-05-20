@@ -44,28 +44,6 @@ Software Engineering Student • Full Stack Developer • Tech Enthusiast
 
 ---
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEUUSERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEUUSERNAME&layout=compact&theme=tokyonight"/>
-
-</div>
-
----
-
-## 🔥 Streak Stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=SEUUSERNAME&theme=tokyonight"/>
-
-</div>
-
----
-
 ## 📫 Contact
 
 <div align="center">
